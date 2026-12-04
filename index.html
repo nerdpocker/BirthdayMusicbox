@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Birthday Music Box</title>
+<title>Birthda Music For Jesther</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--pill:rgba(10,18,52,.8);--pt:#FFF1D0;--tt:#FFD982;--card:#FFF6E4;--ct:#2A1F4F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -262,7 +262,7 @@ function envelope(){const L=$('#play');L.hidden=false;L.style.background='';
   const e=L.querySelector('.env2');
   e.addEventListener('pointerdown',()=>{if(e.classList.contains('open'))return;e.classList.add('open');[392,523,659,784].forEach((f,k)=>T(()=>mb(f,1),k*130));L.style.background='rgba(6,11,31,.6)';
     T(()=>{hint('Scroll down to read the full letter.');const c=document.createElement('div');c.className='card lt';
-      c.innerHTML='<h3>A prayer for you</h3><div class="bd"><p>May this year be gentle with you, and generous too. May your health stay strong, your heart stay light, and your days be full of people who make you feel at home.</p><p>May the doors you knock on open, the dreams you carry grow wings, and every worry you hold find its way to peace. When things get heavy, may you remember how far you have already come.</p><p>And may every wish you made tonight find its way back to you, one by one. Thank you for being exactly who you are.</p><p class="sig">Happy birthday, with all my love ♥</p></div><button class="btn">Close the letter</button>';
+      c.innerHTML='<h3>For You, Jesther</h3><div class="bd"><p>Selamat hari lahir, Jestherku.</p><p>Mungkin hadiah ini gak seberapa, tapi aku harap ini bisa jadi pengingat bahwa aku pernah menjadi saksi di salah satu hari bahagiamu. Bertambahnya usia tentu berarti bertambah pula perjalanan hidup yang akan kamu lalui. Di hidup yang hanya sekali ini, aku harap kamu selalu menemukan alasan untuk bahagia, dengan cara apa pun yang kamu bisa.</p><p>Terima kasih sudah lahir ke dunia. Terima kasih sudah tumbuh menjadi seseorang yang begitu baik hati, dan menjadi teman untuk berbagi cerita sepanjang hari. Kehadiranmu adalah sesuatu yang patut disyukuri, Jesther.</p><p>Aku harap akan selalu ada banyak cinta yang datang kepadamu, dari orang-orang di sekitarmu. Semoga kebaikan dan kasih sayang Tuhan senantiasa menyertaimu, ke mana pun kakimu melangkah. Semoga hal-hal baik selalu menemukan jalan untuk sampai kepadamu.</p><p class="sig">Best wishes, always!<br>— Jojo</p></div><button class="btn">Close the letter</button>';
       L.appendChild(c);c.querySelector('button').onclick=()=>{L.hidden=true;L.innerHTML='';L.style.background='';confetti();done()}},1400)},{once:true})}
 function reset(){TM.forEach(clearTimeout);TM=[];PA=[];phase='key';prog=rot=gifts=0;tempo=1;document.body.classList.remove('day');W.setAttribute('class','');$('#hud').style.visibility='';$('#play').hidden=true;$('#play').innerHTML='';$('#play').style.background='';$('#card').hidden=true;build();bind();
   hint('Wind the key… (drag it in circles, or tap it)');$('#replay').hidden=true}
